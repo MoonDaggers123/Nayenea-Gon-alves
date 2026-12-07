@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayenea Gonçalves | Nutricionista - CRN-3 93261/P</title>
+  <meta name="description" content="Nutrição com ciência, equilíbrio e acolhimento. Atendimento online e presencial em Campinas - SP com a nutricionista Nayenea Gonçalves." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Link para o arquivo CSS externo -->
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Nayenea Gonçalves - Início">
+        <span class="brand-name">Nayenea Gonçalves</span>
+        <span class="brand-role">N U T R I C I O N I S T A</span>
+        <span class="brand-crn">CRN-3 93261/P</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#sobre" class="nav-link">Sobre mim</a>
+        <a href="#atendimentos" class="nav-link">Atendimentos</a>
+        <a href="#consulta" class="nav-link">Consulta</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5519999999999?text=Ol%C3%A1%20Nayenea!%20Gostaria%20de%20saber%20mais%20sobre%20a%20consulta." target="_blank" rel="noopener" class="btn-olive mobile-only">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Fale comigo
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/5519999999999?text=Ol%C3%A1%20Nayenea!%20Gostaria%20de%20saber%20mais%20sobre%20a%20consulta." target="_blank" rel="noopener" class="btn-olive">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Fale comigo
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-botanical" aria-hidden="true">
+      <svg viewBox="0 0 680 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="leafGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#9BA389" stop-opacity="0.72"/>
+            <stop offset="55%" stop-color="#6F785D" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#4A523B" stop-opacity="0.95"/>
+          </linearGradient>
+          <linearGradient id="leafGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#B0B7A0" stop-opacity="0.65"/>
+            <stop offset="60%" stop-color="#7B8468" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#555E45" stop-opacity="0.92"/>
+          </linearGradient>
+          <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#C5CBB8" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#879075" stop-opacity="0.75"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Formas orgânicas de fundo -->
+        <path d="M510 430 C 510 315, 595 210, 680 185 L 680 430 Z" fill="#B5B7A3" fill-opacity="0.58"/>
+        <path d="M350 430 C 445 360, 560 325, 680 340 L 680 430 Z" fill="#C9C5B9" fill-opacity="0.45"/>
+
+        <!-- Caule principal -->
+        <path d="M542 0 C 515 70, 445 140, 395 220 C 375 252, 385 320, 422 430" stroke="#6E765E" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+        <path d="M460 130 C 425 148, 390 158, 355 152" stroke="#6E765E" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+        <path d="M495 75 C 528 70, 558 76, 588 92" stroke="#6E765E" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+        <path d="M405 208 C 438 190, 470 175, 505 168" stroke="#6E765E" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+        <path d="M385 268 C 350 245, 315 225, 275 215" stroke="#6E765E" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+        <path d="M398 338 C 355 305, 305 285, 248 282" stroke="#6E765E" stroke-width="2.1" stroke-linecap="round" opacity="0.8"/>
+
+        <!-- Folhas em aquarela -->
+        <path d="M412 185 C 385 135, 372 72, 405 12 C 428 65, 428 130, 412 185 Z" fill="url(#leafGrad1)"/>
+        <path d="M412 185 C 402 125, 400 68, 405 12" stroke="#4D553F" stroke-width="0.9" opacity="0.5"/>
+
+        <path d="M498 76 C 538 45, 595 45, 642 78 C 592 92, 542 92, 498 76 Z" fill="url(#leafGrad2)"/>
+        <path d="M498 76 C 546 72, 595 73, 642 78" stroke="#4D553F" stroke-width="0.8" opacity="0.45"/>
+
+        <path d="M408 206 C 445 158, 502 135, 558 142 C 510 178, 460 198, 408 206 Z" fill="url(#leafGrad1)"/>
+        <path d="M408 206 C 458 180, 508 160, 558 142" stroke="#4D553F" stroke-width="0.9" opacity="0.5"/>
+
+        <path d="M385 268 C 332 215, 275 182, 210 175 C 258 228, 318 258, 385 268 Z" fill="url(#leafGrad2)"/>
+        <path d="M385 268 C 326 234, 268 204, 210 175" stroke="#4D553F" stroke-width="0.9" opacity="0.5"/>
+
+        <path d="M398 338 C 335 282, 262 252, 182 255 C 242 308, 315 335, 398 338 Z" fill="url(#leafGrad1)"/>
+        <path d="M398 338 C 325 304, 255 278, 182 255" stroke="#4D553F" stroke-width="1" opacity="0.55"/>
+
+        <path d="M392 315 C 425 275, 472 255, 522 262 C 482 296, 438 314, 392 315 Z" fill="url(#leafLight)"/>
+        <path d="M460 130 C 420 112, 380 115, 342 138 C 382 146, 422 145, 460 130 Z" fill="url(#leafLight)"/>
+        <path d="M412 395 C 378 368, 336 355, 292 362 C 332 392, 372 402, 412 395 Z" fill="url(#leafGrad2)" opacity="0.8"/>
+      </svg>
+    </div>
+
+    <div class="hero-bottom-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0 30 Q 260 65, 580 35 T 1180 28 T 1440 15 L 1440 70 L 0 70 Z" fill="#F6F3EE"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Nutrição com ciência,<br>
+          equilíbrio e acolhimento.
+        </h1>
+        <a href="https://wa.me/5519999999999?text=Ol%C3%A1%20Nayenea!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn-olive btn-hero">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Agende sua consulta
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE MIM + CREDENCIAIS + ATENDIMENTOS ================= -->
+  <section class="about-section" id="sobre">
+    <div class="container">
+      <div class="about-grid">
+        
+        <!-- Coluna 1: Sobre mim -->
+        <div class="about-bio">
+          <h2 class="section-heading">Sobre mim</h2>
+          <div class="heading-rule"></div>
+          <p>
+            Acredito em uma nutrição que vai além da alimentação: que considera a individualidade, a rotina e as necessidades de cada pessoa.
+          </p>
+          <p>
+            Meu trabalho é pautado na ciência, no acolhimento e na construção de hábitos alimentares que promovam saúde e qualidade de vida, respeitando a realidade de cada paciente.
+          </p>
+        </div>
+
+        <!-- Coluna 2: Formação & CRN -->
+        <div class="credentials-col">
+          <div class="credential-item">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 14C24 10 27 7 31 7C31 11 28 14 24 14Z"/>
+                <path d="M24 14V10"/>
+                <path d="M24 16.5C20.5 14.5 14 15.5 13 23.5C12 31.5 17.5 39.5 22 39.5C23.2 39.5 23.6 38.8 24 38.8C24.4 38.8 24.8 39.5 26 39.5C30.5 39.5 36 31.5 35 23.5C34 15.5 27.5 14.5 24 16.5Z"/>
+              </svg>
+            </div>
+            <div class="credential-title">Nutricionista</div>
+            <div class="credential-sub">CRN-3 93261/P</div>
+          </div>
+
+          <div class="credential-divider"></div>
+
+          <div class="credential-item">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19L24 10L44 19L24 28L4 19Z"/>
+                <path d="M12 22.8V32C12 35.5 17.4 38 24 38C30.6 38 36 35.5 36 32V22.8"/>
+                <path d="M41 20.5V31"/>
+                <circle cx="41" cy="32.5" r="1.5"/>
+              </svg>
+            </div>
+            <div class="credential-desc">
+              Pós-graduanda em<br>
+              Nutrição Clínica Hospitalar
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna 3: Card Atendimentos -->
+        <div class="atendimentos-card" id="atendimentos">
+          <h2 class="card-heading">Atendimentos</h2>
+          
+          <div class="atendimento-item">
+            <div class="atendimento-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="7" width="24" height="16" rx="2"/>
+                <path d="M3 23H33L31 26.5H5L3 23Z"/>
+              </svg>
+            </div>
+            <div class="atendimento-text">
+              <strong>Online</strong>
+            </div>
+          </div>
+
+          <div class="atendimento-item">
+            <div class="atendimento-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 32C18 32 28 22.2 28 14C28 8.477 23.523 4 18 4C12.477 4 8 8.477 8 14C8 22.2 18 32 18 32Z"/>
+                <circle cx="18" cy="14" r="4"/>
+              </svg>
+            </div>
+            <div class="atendimento-text">
+              <strong>Presencial no</strong><br>
+              Jardim Guanabara,<br>
+              Campinas – SP,<br>
+              mediante agendamento.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= O QUE ESTÁ INCLUSO NA CONSULTA ================= -->
+  <section class="included-section" id="consulta">
+    <div class="container">
+      <div class="included-header">
+        <span class="included-line" aria-hidden="true"></span>
+        <h2 class="included-title">O que está incluso na consulta?</h2>
+        <span class="included-line" aria-hidden="true"></span>
+      </div>
+
+      <div class="included-grid">
+        <!-- Item 1 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="5" width="16" height="19" rx="2"/>
+              <path d="M10 5V4C10 3.45 10.45 3 11 3H17C17.55 3 18 3.45 18 4V5"/>
+              <path d="M10.5 14.5L13 17L17.5 12"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Avaliação<br>
+            nutricional<br>
+            individualizada
+          </p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="5" width="18" height="18" rx="3"/>
+              <rect x="9" y="8" width="10" height="4" rx="1"/>
+              <circle cx="14" cy="16" r="1.5"/>
+              <path d="M11 20C11.5 18.5 12.6 18 14 18C15.4 18 16.5 18.5 17 20"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Bioimpedância<br>
+            e adipometria
+          </p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="14" cy="14" r="6.5"/>
+              <circle cx="14" cy="14" r="3.8"/>
+              <path d="M4.5 7.5V12.5C4.5 13.6 5.4 14.5 6.5 14.5V21"/>
+              <path d="M6.5 7.5V12"/>
+              <path d="M23.5 7.5V21"/>
+              <path d="M23.5 7.5C22 8.5 21.8 11.5 23.5 13"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Plano alimentar<br>
+            personalizado,<br>
+            considerando rotina,<br>
+            necessidades e<br>
+            preferências
+          </p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="8" y="4" width="12" height="20" rx="2.5"/>
+              <line x1="12.5" y1="7" x2="15.5" y2="7"/>
+              <circle cx="14" cy="20.5" r="0.8" fill="currentColor"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Acesso ao aplicativo<br>
+            Nutrium para consultar<br>
+            o plano alimentar e<br>
+            registrar refeições
+          </p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12A7 7 0 0 0 8.5 9.5L7 11"/>
+              <polyline points="7 7 7 11 11 11"/>
+              <path d="M7 16A7 7 0 0 0 19.5 18.5L21 17"/>
+              <polyline points="21 21 21 17 17 17"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Acompanhamento<br>
+            e ajustes no<br>
+            planejamento
+          </p>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="included-item">
+          <div class="icon-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 15V13.5C6.5 9.36 9.86 6 14 6C18.14 6 21.5 9.36 21.5 13.5V15"/>
+              <rect x="5" y="13.5" width="3" height="5.5" rx="1.5"/>
+              <rect x="20" y="13.5" width="3" height="5.5" rx="1.5"/>
+              <path d="M21.5 19C21.5 21.2 19.5 22.5 16.5 22.5H14.5"/>
+            </svg>
+          </div>
+          <p class="included-text">
+            Orientações<br>
+            e suporte<br>
+            nutricional
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL & FOOTER ================= -->
+  <footer class="cta-footer" id="contato">
+    <div class="footer-top-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0 10 Q 380 42, 760 22 T 1440 28 L 1440 0 L 0 0 Z" fill="#F6F3EE"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="cta-grid">
+        <div class="cta-left">
+          <h2 class="cta-title">Vamos cuidar da sua saúde?</h2>
+          <p class="cta-subtitle">
+            Fale comigo pelo <strong>WhatsApp</strong> ou me acompanhe no Instagram!
+          </p>
+
+          <div class="cta-buttons">
+            <a href="https://wa.me/5519999999999?text=Ol%C3%A1%20Nayenea!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn-olive">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5
